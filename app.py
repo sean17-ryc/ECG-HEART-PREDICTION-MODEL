@@ -73,9 +73,4 @@ demo = gr.Interface(
     description="Upload an ECG scan image and get the predicted class + probability of MI/PMI risk."
 )
 
-if __name__ == "__main__":
-    demo.launch(
-        server_name="0.0.0.0",
-        server_port=int(os.environ.get("PORT", 7860)),
-        share=True  # helps in environments where localhost isn't accessible
-    )
+demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
