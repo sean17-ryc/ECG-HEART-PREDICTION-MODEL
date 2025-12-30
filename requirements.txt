@@ -1,0 +1,9 @@
+gradio==4.44.1
+gradio_client==1.4.0
+
+tensorflow
+numpy
+pillow
+opencv-python-headless
+scikit-image
+huggingface_hub==0.26.5
